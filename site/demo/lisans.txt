@@ -1,0 +1,72 @@
+BLAZAR LİSANSI (Sürüm 1, 2 Ocak 2027)
+Telif hakkı (c) 2026-2027 batuhan6666. Bütün hakları saklıdır.
+
+1. Kapsam. Bu lisans Blazar'ın 0.5.0 ve sonraki sürümleri için geçerlidir:
+   uygulama, kurulum ve kaldırma programı, tarayıcı eklentisi, arayüz,
+   görseller ve belgeler ("Yazılım").
+2. İzin. Yazılımı istediğiniz sayıda bilgisayara ücretsiz kurabilir ve
+   kullanabilirsiniz. Bu izin devredilemez ve münhasır değildir.
+3. Yasaklar. Hak sahibinin önceden verdiği yazılı izin olmadan:
+   a) Yazılımı veya bir bölümünü kopyalayıp dağıtamaz, yeniden
+      yayınlayamaz, satamaz, kiralayamaz, ücretli bir ürün veya hizmetin
+      parçası yapamazsınız. Resmi indirme sayfasına bağlantı vermek
+      serbesttir.
+   b) Yazılımı değiştiremez veya ondan türetilmiş bir eser oluşturamazsınız.
+   c) Yazılımı kaynak koda dönüştüremez, parçalarına ayıramaz veya tersine
+      mühendislik yapamazsınız. Yasanın sözleşmeyle kaldırılamayacağını
+      belirttiği haklar saklıdır.
+   d) Telif, lisans ve marka bildirimlerini kaldıramaz veya
+      değiştiremezsiniz.
+4. Ad ve logo. Bu lisans "Blazar" adını, logosunu ve karadelik görselini
+   kullanma hakkı vermez.
+5. Üçüncü taraf parçalar. Yazılımdaki ve Yazılımın indirdiği üçüncü taraf
+   parçalar kendi lisanslarına tabidir ve bu lisans o hakları kısıtlamaz.
+   Listesi ve metinleri "Üçüncü taraf lisansları" dosyasındadır.
+6. Önceki sürümler. 0.4.0 ve öncesi AGPL-3.0-or-later ile yayınlanmıştır ve
+   o lisansla kalır. oynatici/blazar.lua dosyası MIT lisanslıdır.
+7. İçerik. Yalnızca indirme hakkınız olan içeriği indirin. İndirilen
+   içerikten kullanıcı sorumludur.
+8. Garanti yoktur. Yazılım "olduğu gibi" sunulur. Yasanın izin verdiği
+   ölçüde hak sahibi, açık veya örtülü hiçbir garanti vermez ve kullanımdan
+   doğan zararlardan sorumlu değildir.
+9. Sona erme. Bu koşullara uyulmazsa izin kendiliğinden sona erer ve
+   Yazılımın kopyaları silinmelidir.
+
+Türkçe ve İngilizce metin arasında fark olursa Türkçe metin geçerlidir.
+
+
+BLAZAR LICENSE (Version 1, 2 January 2027)
+Copyright (c) 2026-2027 batuhan6666. All rights reserved.
+
+1. Scope. This license applies to Blazar 0.5.0 and later: the application,
+   the setup and removal program, the browser extension, the interface,
+   artwork and documentation (the "Software").
+2. Grant. You may install and use the Software free of charge on any number
+   of computers. This permission is non-exclusive and non-transferable.
+3. Restrictions. Without prior written permission of the copyright holder
+   you may not:
+   a) copy and distribute, republish, sell, rent or make the Software or any
+      part of it a component of a paid product or service. Linking to the
+      official download page is allowed.
+   b) modify the Software or create derivative works of it.
+   c) decompile, disassemble or reverse engineer the Software, except to the
+      extent that the law grants this right regardless of contract.
+   d) remove or change copyright, license or trademark notices.
+4. Name and logo. This license gives no right to use the "Blazar" name, its
+   logo or the black hole artwork.
+5. Third-party parts. Third-party parts included in or downloaded by the
+   Software are subject to their own licenses, and this license does not
+   limit those rights. They are listed, with their texts, in the
+   "Third-party licenses" file.
+6. Earlier versions. Version 0.4.0 and earlier were released under
+   AGPL-3.0-or-later and remain under that license. The file
+   oynatici/blazar.lua is under the MIT License.
+7. Content. Download only content that you have the right to download. The
+   user is responsible for downloaded content.
+8. No warranty. The Software is provided "as is". To the extent permitted by
+   law, the copyright holder gives no warranty, express or implied, and is
+   not liable for damages arising from its use.
+9. Termination. This permission ends automatically if these terms are not
+   followed, and all copies of the Software must then be deleted.
+
+If the Turkish and English texts differ, the Turkish text prevails.

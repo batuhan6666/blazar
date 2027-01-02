@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blazar browser extension: privacy policy</title>
+<link rel="icon" href="logo.svg">
+<style>
+  body { margin: 0; background: #050302; color: #f7eade; font: 16px/1.6 'Segoe UI', system-ui, sans-serif; }
+  main { max-width: 68ch; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; } h2 { font-size: 19px; margin: 34px 0 6px; }
+  p, ul { margin: 0 0 12px; } ul { padding-left: 20px; } a { color: #ffb067; } .tarih { color: #ab998b; }
+  section + section { margin-top: 72px; padding-top: 48px; border-top: 1px solid rgb(255 205 170 / 0.22); }
+</style>
+</head>
+<body>
+<main>
+<section>
+  <h1>Privacy policy for the Blazar browser extension</h1>
+  <p class="tarih">2 January 2027. <a href="#tr">Türkçe</a></p>
+  <p>The extension sends videos you choose to the Blazar app on the same computer. It has no server, no analytics and no ads. The developer receives no data.</p>
+  <h2>What the extension handles</h2>
+  <ul>
+    <li><strong>Page address and title, the link of the post that contains the video, the address of the video file.</strong> Sent to the Blazar app when you open the download menu, choose a download command or add a video to the list.</li>
+    <li><strong>Video stream addresses.</strong> HLS, DASH and video file addresses requested by an open tab are kept in the browser's memory so they can be listed. To recognize a stream, the extension checks the type of the response and the beginning of stream lists the page has loaded. The addresses are removed when the tab closes or opens another page.</li>
+    <li><strong>Site cookies.</strong> Read only for the site of the video or file, and only when you open the download menu, choose a download command, add a video to the list, or when a file download is handed to Blazar. They let the app reach files and qualities that need your sign-in. This is on by default; you can turn it off in the app under Settings, Browser extension.</li>
+    <li><strong>YouTube video pages.</strong> The Firefox version and the version installed from the app read public format information from YouTube pages to show the bitrate. The Chrome Web Store version does not work on YouTube.</li>
+    <li><strong>Links on list pages.</strong> On Twitch and Kick (and on YouTube, except in the Chrome Web Store version), the video links on the page are sent to the Blazar app, if it is running, to mark the videos that are already in your list. You can turn this off in the extension menu.</li>
+    <li><strong>Site rules.</strong> Once a day the extension asks the Blazar app for the address patterns of supported sites. They are data, not code; nothing about you is sent.</li>
+    <li><strong>Channel notes.</strong> Notes you write for a channel are saved in the Blazar app.</li>
+    <li><strong>Browser downloads.</strong> When you start downloading a file in the browser, its address, name and size, the address of the page, the language, format and identification headers the browser sends, and the site's cookies are sent to the Blazar app, which downloads the file. The results of the last 20 attempts (time, site, file name, result) are kept in the browser and in the app. Downloads in private windows, files made by the page itself and files requested with a form stay in the browser. On by default; you can turn it off, change the file types and exclude sites in the app, or turn it off in the extension menu.</li>
+  </ul>
+  <h2>Where it goes</h2>
+  <p>Data goes only to the Blazar app on your computer, through the browser's native messaging. It is not sold or shared with anyone. The app contacts the site you chose in order to read and download the video.</p>
+  <h2>Storage</h2>
+  <p>The browser stores the extension's settings and bitrate values. The app keeps the cookies separately for each site, encrypted with Windows data protection (DPAPI) for your user account. While a video is being read or downloaded they are in a temporary file on your computer, which is deleted afterwards. Cookies are not written to logs. Sign-ins not renewed for 60 days are deleted; you can delete one or all of them in the app under Settings, Accounts.</p>
+  <h2>Your choices</h2>
+  <p>You can turn off the download button and the handing over of downloads in the extension menu, turn off the use of sign-ins in the app, or remove the extension at any time.</p>
+  <h2>Chrome Web Store</h2>
+  <p>The use of information received from Chrome APIs adheres to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+  <h2>Contact</h2>
+  <p><a href="https://github.com/batuhan6666/blazar/issues">github.com/batuhan6666/blazar/issues</a></p>
+</section>
+<section id="tr" lang="tr">
+  <h1>Blazar tarayıcı eklentisi gizlilik politikası</h1>
+  <p class="tarih">2 Ocak 2027</p>
+  <p>Eklenti, seçtiğiniz videoları aynı bilgisayardaki Blazar uygulamasına gönderir. Sunucusu, kullanım ölçümü ve reklamı yoktur. Geliştiriciye hiçbir veri gelmez.</p>
+  <h2>Eklentinin kullandığı veriler</h2>
+  <ul>
+    <li><strong>Sayfa adresi ve başlığı, videonun bulunduğu gönderinin bağlantısı, video dosyasının adresi.</strong> İndirme menüsünü açtığınızda, bir indirme komutu seçtiğinizde veya listeye video eklediğinizde Blazar uygulamasına gönderilir.</li>
+    <li><strong>Yayın adresleri.</strong> Açık sekmenin istediği HLS, DASH ve video dosyası adresleri listelenmek üzere tarayıcının belleğinde tutulur. Yayını tanımak için yanıtın türüne ve sayfanın yüklediği yayın listelerinin başına bakılır. Sekme kapanınca veya başka sayfa açılınca silinir.</li>
+    <li><strong>Site çerezleri.</strong> Yalnızca videonun veya dosyanın sitesi için, yalnızca indirme menüsünü açtığınızda, bir indirme komutu seçtiğinizde, listeye video eklediğinizde veya bir dosya indirmesi Blazar'a geçtiğinde okunur. Uygulamanın oturum gerektiren dosyalara ve kalitelere ulaşmasını sağlar. Açık gelir; uygulamadaki Ayarlar, Tarayıcı eklentisi bölümünden kapatılabilir.</li>
+    <li><strong>YouTube video sayfaları.</strong> Firefox sürümü ve uygulamadan kurulan sürüm, bitrate değerini göstermek için YouTube sayfalarındaki biçim bilgisini okur. Chrome Web Mağazası sürümü YouTube'da çalışmaz.</li>
+    <li><strong>Liste sayfalarındaki bağlantılar.</strong> Twitch ve Kick'te (Chrome Web Mağazası sürümü dışında YouTube'da da) sayfadaki video bağlantıları, açıksa Blazar uygulamasına gönderilir; listenizde olan videolar böyle işaretlenir. Eklenti menüsünden kapatılabilir.</li>
+    <li><strong>Site kuralları.</strong> Eklenti günde bir kez Blazar uygulamasından desteklenen sitelerin adres kalıplarını alır. Bunlar kod değil veridir; sizinle ilgili bir şey gönderilmez.</li>
+    <li><strong>Kanal notları.</strong> Bir kanal için yazdığınız notlar Blazar uygulamasına kaydedilir.</li>
+    <li><strong>Tarayıcı indirmeleri.</strong> Tarayıcıda bir dosyayı indirmeye başladığınızda dosyanın adresi, adı ve boyutu, sayfanın adresi, tarayıcının gönderdiği dil, biçim ve kimlik başlıkları ve sitenin çerezleri Blazar uygulamasına gönderilir, dosyayı Blazar indirir. Son 20 denemenin sonucu (zaman, site, dosya adı, sonuç) tarayıcıda ve uygulamada tutulur. Gizli pencerelerdeki indirmeler, sayfanın kendi ürettiği dosyalar ve formla istenen dosyalar tarayıcıda kalır. Açık gelir; uygulamadan kapatılabilir, dosya türleri değiştirilebilir, siteler hariç tutulabilir. Eklenti menüsünden de kapatılabilir.</li>
+  </ul>
+  <h2>Verilerin gittiği yer</h2>
+  <p>Veriler, tarayıcının yerel mesajlaşma özelliğiyle yalnızca bilgisayarınızdaki Blazar uygulamasına gider. Satılmaz, kimseyle paylaşılmaz. Uygulama, videoyu okumak ve indirmek için seçtiğiniz siteye bağlanır.</p>
+  <h2>Saklama</h2>
+  <p>Tarayıcı, eklentinin ayarlarını ve bitrate değerlerini saklar. Uygulama çerezleri her site için ayrı, Windows veri korumasıyla (DPAPI) kullanıcı hesabınıza bağlı şifreleyerek saklar. Video okunurken veya inerken bilgisayarınızdaki geçici bir dosyada durur, sonra silinir. Çerezler günlüğe yazılmaz. 60 gün yenilenmeyen oturum silinir; uygulamadaki Ayarlar, Hesaplar bölümünden biri veya tümü silinebilir.</p>
+  <h2>Seçenekler</h2>
+  <p>İndirme düğmesini ve indirmelerin Blazar'a geçmesini eklenti menüsünden, oturum kullanımını uygulamadan kapatabilir veya eklentiyi kaldırabilirsiniz.</p>
+  <h2>İletişim</h2>
+  <p><a href="https://github.com/batuhan6666/blazar/issues">github.com/batuhan6666/blazar/issues</a></p>
+</section>
+</main>
+</body>
+</html>

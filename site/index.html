@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blazar: video ve dosya indirme programı</title>
+  <meta name="description" content="Windows için ücretsiz video ve dosya indirme programı. YouTube, Twitch, Kick ve diğer siteler.">
+  <meta name="theme-color" content="#050302">
+  <meta property="og:title" content="Blazar">
+  <meta property="og:description" content="Windows için ücretsiz video ve dosya indirme programı.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://batuhan6666.github.io/blazar/">
+  <meta property="og:image" content="https://batuhan6666.github.io/blazar/kapak.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./logo.svg" type="image/svg+xml">
+  <script type="module" crossorigin src="./assets/index-D_tCJnqv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-_Z8M9HFJ.css">
+</head>
+<body>
+  <canvas id="uzay" aria-hidden="true"></canvas>
+
+  <header>
+    <nav>
+      <button id="dil" lang="en">English</button>
+      <a data-depo href="https://github.com/batuhan6666/blazar">GitHub</a>
+    </nav>
+  </header>
+
+  <main id="ust">
+    <section data-sahne="acilis" class="acilis">
+      <h1>Blazar</h1>
+      <p class="ne" data-i="ne">Windows için ücretsiz video ve dosya indirme programı.</p>
+      <p class="dugmeler"><a class="dugme" data-indir data-depo href="https://github.com/batuhan6666/blazar" data-i="kaynak">GitHub</a><span data-surumyok data-i="surumyok">Kurulum dosyası henüz yok.</span></p>
+    </section>
+
+    <section data-sahne="indirme" class="uygulama">
+      <figure class="ekran" id="demo">
+        <img data-ekran="indirme" width="2360" height="1520" fetchpriority="high" alt="Blazar indirme listesi" data-a="aIndirme">
+        <button id="dene" class="dugme" data-i="dene">Tarayıcıda dene</button>
+      </figure>
+      <div class="yazi genis">
+        <h2 data-i="h1">İndirme</h2>
+        <p data-i="p1">YouTube, Twitch, Kick ve yt-dlp'nin desteklediği siteler. Videonun boyutu, çözünürlüğü ve bitrate'i indirmeden önce listede görünür.</p>
+        <p data-i="p1b">Video dışındaki dosyalar da iner. İndirme başlamadan önce dosya adı, klasör ve kalite seçilir. Yarıda kalan indirme kaldığı yerden devam eder.</p>
+      </div>
+    </section>
+
+    <section data-sahne="liste" class="ozellik sola">
+      <figure class="ekran"><img data-ekran="indirilecek" width="2360" height="1520" loading="lazy" alt="İndirilecekler: klasörlere ayrılmış bağlantılar" data-a="aListe"></figure>
+      <div class="yazi">
+        <h2 data-i="h8">İndirilecekler</h2>
+        <p data-i="p8">Bağlantılar ayrı bir listede toplanır, klasör ve etiketlerle ayrılır. Videolar indirilmeden izlenebilir.</p>
+        <p data-i="p8b">TXT, Markdown, CSV, HTML ve JSON dosyalarındaki bağlantılar listeye aktarılır. Liste belirlenen saatte kendiliğinden inebilir.</p>
+      </div>
+    </section>
+
+    <section data-sahne="kutuphane" class="ozellik saga">
+      <div class="yazi">
+        <h2 data-i="h2">Kütüphane</h2>
+        <p data-i="p2">Videolar klasör, renk, etiket ve notla düzenlenir. Kanal, yayın tarihi, codec ve bitrate bilgisi videoyla birlikte saklanır.</p>
+        <p data-i="p2b">Videoları başka diske taşırken oluşturma ve değiştirme tarihleri değişmez.</p>
+      </div>
+      <figure class="ekran"><img data-ekran="kutuphane" width="2360" height="1520" loading="lazy" alt="Kütüphane: küçük resimler, klasörler ve video bilgileri" data-a="aKutuphane"></figure>
+    </section>
+
+    <section data-sahne="oynatici" class="ozellik sola">
+      <figure class="ekran"><img data-ekran="oynatici" width="2360" height="1520" loading="lazy" alt="Oynatıcı: zaman çizgisi, kare numarası ve A-B tekrar" data-a="aOynatici"></figure>
+      <div class="yazi">
+        <h2 data-i="h3">Oynatıcı</h2>
+        <p data-i="p3">Kare kare ilerleme, A-B tekrar ve 0,25x ile 3x arası hız. Zaman çizgisinde önizleme gösterir.</p>
+        <p data-i="p3b">İstenirse video mpv ile ayrı pencerede açılır. Videonun yalnızca seçilen bölümleri indirilebilir; bölümler yeniden kodlanmadan birleştirilir.</p>
+      </div>
+    </section>
+
+    <section data-sahne="eklenti" class="ozellik saga tam">
+      <div class="yazi">
+        <h2 data-i="h4">Tarayıcı eklentisi</h2>
+        <p data-i="p4">Chrome, Edge, Brave ve Firefox için. Videonun üzerine indirme düğmesi ekler; kalite, boyut ve bitrate menüde yazar.</p>
+        <p data-i="p4b">Videonun başlangıç ve bitişi sayfada işaretlenip yalnızca o bölüm indirilebilir. Giriş isteyen videolarda tarayıcıdaki oturumu kullanır.</p>
+        <p class="magazalar"><a class="dugme ikinci" data-magaza="chrome" href="https://chromewebstore.google.com/detail/blazar/hdiakakobaefipkpjjjjdanacpehbahl" data-i="mChrome">Chrome Web Mağazası</a><a class="dugme ikinci" data-magaza="firefox" href="https://addons.mozilla.org/firefox/addon/blazar/" data-i="mFirefox">Firefox Eklentileri</a></p>
+        <p class="kucuk" data-i="mNot">Chrome mağazasındaki sürüm, mağaza kuralları gereği YouTube'da çalışmaz. YouTube için eklenti uygulamadan elle kurulur.</p>
+      </div>
+      <figure class="ekran"><img data-ekran="eklenti" width="2360" height="1328" loading="lazy" alt="Videonun üzerindeki indirme menüsü" data-a="aEklenti"></figure>
+    </section>
+
+    <section data-sahne="diger" class="diger">
+      <div class="liste" role="tablist" aria-orientation="vertical">
+        <button role="tab" id="s-arama" aria-controls="gosterim" aria-selected="true" data-goster="arama"><b data-i="d1">Arama</b><span data-i="d1b">YouTube, Twitch ve Kick'te kanal, oyun ve başlık tek kutudan aranır.</span></button>
+        <button role="tab" id="s-oyunlar" aria-controls="gosterim" aria-selected="false" data-goster="oyunlar"><b data-i="d2">Oyunlar</b><span data-i="d2b">Oyunun resmine tıklanınca Twitch ve Kick'teki klipleri listelenir.</span></button>
+        <button role="tab" id="s-takip" aria-controls="gosterim" aria-selected="false" data-goster="takip"><b data-i="d3">Takip</b><span data-i="d3b">Gizli bir video herkese açılınca bildirim gönderir.</span></button>
+        <button role="tab" id="s-kanallar" aria-controls="gosterim" aria-selected="false" data-goster="kanallar"><b data-i="d4">Kanallar</b><span data-i="d4b">Kanallar için not ve yapılacaklar listesi.</span></button>
+        <button role="tab" id="s-tema" aria-controls="gosterim" aria-selected="false" data-goster="tema"><b data-i="d6">Temalar</b><span data-i="d6b">Altı renk seçeneği, biri açık.</span></button>
+        <button role="tab" id="s-telegram" aria-controls="gosterim" aria-selected="false" data-goster="telegram"><b><bdi data-i="d5">Telegram</bdi> <i data-i="deneme">Beta</i></b><span data-i="d5b">Videoları Telegram'a yükler, indirmeden oynatır.</span></button>
+      </div>
+      <figure class="ekran" id="gosterim" role="tabpanel" aria-labelledby="s-arama"><img data-ekran="arama" width="2360" height="1520" loading="lazy" alt=""></figure>
+    </section>
+
+    <section data-sahne="bellek" class="bellek">
+      <div class="yapisik">
+        <h2 data-i="h6">Bellek kullanımı</h2>
+        <div>
+          <p data-i="p6">Pencere kapatılınca program bildirim alanında çalışmaya devam eder, indirmeler durmaz.</p>
+          <p class="kucuk" data-i="olcum">Windows 11'de ölçülen yaklaşık değerler.</p>
+        </div>
+        <dl>
+          <div><dt data-i="acik">Pencere açık</dt><dd data-i="acikMb">280 MB</dd></div>
+          <div><dt data-i="kapali">Bildirim alanında</dt><dd data-i="kapaliMb">5 MB</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section data-sahne="son" class="son">
+      <h2 data-i="h7">Sürümler ve hata bildirimi</h2>
+      <p data-i="p7">Bütün sürümler ve sürüm notları GitHub'dadır. Hatalar da oradan bildirilir.</p>
+      <p class="dugmeler"><a class="dugme" data-depo href="https://github.com/batuhan6666/blazar" data-i="depo">GitHub'da aç</a><a class="dugme ikinci" id="destek" hidden data-i="destek">Bağış yap</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i="uyari">Yalnızca indirme izniniz olan videoları indirin.</p>
+    <p data-i="ornek">Ekran görüntülerindeki videolar örnektir.</p>
+    <p><a href="./gizlilik.html" data-i="gizlilik">Gizlilik</a> <a href="./lisans.txt" data-i="lisans">Lisans</a> <a href="./lisanslar.txt" data-i="ucuncu">Üçüncü taraf lisansları</a></p>
+    <p><span data-i="simge">Simgeler:</span> Solar, 480 Design, CC BY 4.0</p>
+  </footer>
+</body>
+</html>

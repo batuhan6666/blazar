@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Blazar">
+  <defs>
+    <linearGradient id="j" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b7dff" stop-opacity="0"/><stop offset=".55" stop-color="#8fb2ff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#b32404"/><stop offset=".4" stop-color="#ff7a2b"/><stop offset=".8" stop-color="#ffe2c0"/><stop offset="1" stop-color="#ffb067"/></linearGradient>
+    <linearGradient id="h" x1="0" x2="1"><stop offset="0" stop-color="#ff5a1f"/><stop offset=".55" stop-color="#ffc48a"/><stop offset="1" stop-color="#fff6ea"/></linearGradient>
+  </defs>
+  <style>
+    .t{fill:none;stroke:url(#h)}
+    .a{stroke-dasharray:26 5 40 7 14 4;animation:a 7s linear infinite}
+    .b{stroke-dasharray:30 6 52 8;animation:a 4s linear infinite reverse}
+    .j{transform-origin:64px 64px;animation:j 2.2s ease-in-out infinite alternate}
+    @keyframes a{to{stroke-dashoffset:-192}}
+    @keyframes j{from{opacity:.7;transform:scaleY(.94)}to{opacity:1;transform:scaleY(1.03)}}
+    @media (prefers-reduced-motion:reduce){.a,.b,.j{animation:none}}
+  </style>
+  <g transform="rotate(16 64 64)">
+    <g class="j"><path id="u" d="M59.500 42 62.500 0h3l3 42z" fill="url(#j)"/><use href="#u" transform="rotate(180 64 64)"/></g>
+    <circle cx="64" cy="64" r="37" fill="none" stroke="#a82205" stroke-width="3"/>
+    <circle class="t" cx="64" cy="64" r="32" stroke-width="7.5"/>
+    <circle class="a" cx="64" cy="64" r="33.500" fill="none" stroke="#fff" stroke-opacity=".38" stroke-width="1.500"/>
+    <circle class="b" cx="64" cy="64" r="30.500" fill="none" stroke="#7a1a02" stroke-opacity=".4" stroke-width="1.200"/>
+    <circle cx="64" cy="64" r="27" fill="#000" stroke="#fff1e2" stroke-width="1.6"/>
+    <path d="M1 62c26 9 39 9.500 63 9.500S101 71 127 62C103 84 84 85 64 85S25 84 1 62z" fill="url(#d)"/>
+    <path class="b" d="M12 70c20 7 34 7.500 52 7.500S96 77 116 70" fill="none" stroke="#fff6ea" stroke-opacity=".75" stroke-width="1.800"/>
+  </g>
+</svg>
